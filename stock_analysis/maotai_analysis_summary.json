@@ -1,0 +1,41 @@
+{
+  "stock_name": "贵州茅台",
+  "stock_code": "600519",
+  "analysis_date": "2026-02-04",
+  "data_period": {
+    "start": "2025-02-05",
+    "end": "2026-02-04",
+    "trading_days": 248
+  },
+  "price_analysis": {
+    "start_price": 1403.8,
+    "end_price": 1499.99,
+    "price_change": 96.19000000000005,
+    "total_return": 6.852115685995153,
+    "highest_price": 1657.99,
+    "lowest_price": 1322.01,
+    "average_price": 1470.4552016129032
+  },
+  "max_gain_day": {
+    "date": "2026-01-29",
+    "close_price": 1437.72,
+    "change_pct": 8.614554767354887,
+    "volume": 189534
+  },
+  "max_loss_day": {
+    "date": "2025-04-07",
+    "close_price": 1500.0,
+    "change_pct": -4.390393146703387,
+    "volume": 101953
+  },
+  "volume_analysis": {
+    "avg_volume": 35776.4879032258,
+    "avg_volume_30days": 52917.166666666664,
+    "total_volume": 8872569
+  },
+  "trading_statistics": {
+    "up_days": 115,
+    "down_days": 131,
+    "flat_days": 2
+  }
+}
